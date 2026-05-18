@@ -30,26 +30,14 @@
         <button class="btn" onclick="selectMode('rnd')">[Случайный режим]</button>
     </div>
 
-    <div id="screen-part" class="card hidden">
-        <h2 id="mode-title">Выберите часть</h2>
-        <!-- 你以后加了更多题，可以自行修改这里的数字，比如 (100, 300) -->
-        <button class="btn" onclick="startTest(0, 100)">Часть 1 (1-100)</button>
-        <button class="btn" onclick="startTest(100, 200)">Часть 2 (101-200)</button>
-        <button class="btn" onclick="startTest(200, 9999)">Часть 3 (201+)</button>
-        <button class="btn" style="background:#9e9e9e" onclick="location.reload()">Назад</button>
-    </div>
-
-    <div id="screen-test" class="hidden">
-        <div class="stats">
-            <span id="stat-progress">Вопрос: 0 / 0</span>
-            <span id="stat-score">Верно: 0 | Ошибки: 0</span>
-        </div>
-        <div class="card">
-            <div id="question-container" class="question-text"></div>
-            <div id="options-container"></div>
-            <button id="btn-next" class="btn hidden" onclick="nextQuestion()">Следующий вопрос</button>
-        </div>
-    </div>
+<div id="screen-part" class="card hidden">
+    <h2 id="mode-title">Выберите часть</h2>
+    <button class="btn" onclick="startTest(0, 45)">Часть 1 (1-45)</button>
+    <button class="btn" onclick="startTest(45, 90)">Часть 2 (46-90)</button>
+    <button class="btn" onclick="startTest(90, 135)">Часть 3 (91-135)</button>
+    <button class="btn" onclick="startTest(135, 180)">Часть 4 (136-180)</button>
+    <button class="btn" style="background:#9e9e9e" onclick="location.reload()">Назад</button>
+</div>
 
     <div id="screen-result" class="card hidden">
         <h2>Результат</h2>
