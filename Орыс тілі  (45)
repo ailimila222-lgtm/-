@@ -39,6 +39,18 @@
     <button class="btn" style="background:#9e9e9e" onclick="location.reload()">Назад</button>
 </div>
 
+    <div id="screen-test" class="hidden">
+        <div class="stats">
+            <span id="stat-progress">Вопрос: 0 / 0</span>
+            <span id="stat-score">Верно: 0 | Ошибки: 0</span>
+        </div>
+        <div class="card">
+            <div id="question-container" class="question-text"></div>
+            <div id="options-container"></div>
+            <button id="btn-next" class="btn hidden" onclick="nextQuestion()">Следующий вопрос</button>
+        </div>
+    </div>
+
     <div id="screen-result" class="card hidden">
         <h2>Результат</h2>
         <h1 id="final-score" style="font-size: 3rem; text-align:center;">0%</h1>
